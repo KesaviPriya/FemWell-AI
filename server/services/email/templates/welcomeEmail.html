@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #FAFAFA; margin: 0; padding: 20px; color: #1E1B4B; }
+    .container { max-width: 600px; margin: 0 auto; background: #FFFFFF; border-radius: 12px; border: 1px solid #E5E7EB; padding: 30px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); }
+    .header { text-align: center; border-bottom: 2px solid #7C3AED; padding-bottom: 15px; }
+    .logo { font-size: 24px; font-weight: bold; color: #7C3AED; }
+    .content { padding: 20px 0; line-height: 1.6; }
+    .btn { display: inline-block; padding: 12px 24px; background-color: #7C3AED; color: #FFFFFF !important; text-decoration: none; border-radius: 8px; font-weight: bold; margin: 20px 0; }
+    .footer { text-align: center; font-size: 11px; color: #6B7280; border-top: 1px solid #E5E7EB; padding-top: 15px; margin-top: 25px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">FemWell AI</div>
+    </div>
+    <div class="content">
+      <h2>Welcome to FemWell AI!</h2>
+      <p>Hello {{name}},</p>
+      <p>Thank you for verifying your email address. Your account is now fully active! You have taken an important step towards understanding your body, mapping your hormonal health, and protecting your future.</p>
+      <p>With FemWell AI, you can:</p>
+      <ul>
+        <li>Complete multi-disease risk assessments (PCOS, thyroid issues, endometriosis, and more).</li>
+        <li>Upload lab reports to extract parameters and receive plain-language explanations.</li>
+        <li>Track daily symptoms, mood scales, and menstrual cycle calendars.</li>
+        <li>Share reports with a verified clinician or review personalized wellness guides.</li>
+      </ul>
+      <div style="text-align: center;">
+        <a href="{{url}}" class="btn">Go to Dashboard</a>
+      </div>
+      <p>Here's to your health and wellness journey!</p>
+    </div>
+    <div class="footer">
+      <p>FemWell AI — Know Your Body. Protect Your Future.</p>
+      <p>Disclaimer: FemWell AI is a preventive health screening and educational tool. It does not provide medical diagnoses. Always consult a licensed healthcare provider for medical advice.</p>
+    </div>
+  </div>
+</body>
+</html>

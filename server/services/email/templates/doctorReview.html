@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #FAFAFA; margin: 0; padding: 20px; color: #1E1B4B; }
+    .container { max-width: 600px; margin: 0 auto; background: #FFFFFF; border-radius: 12px; border: 1px solid #E5E7EB; padding: 30px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); }
+    .header { text-align: center; border-bottom: 2px solid #7C3AED; padding-bottom: 15px; }
+    .logo { font-size: 24px; font-weight: bold; color: #7C3AED; }
+    .content { padding: 20px 0; line-height: 1.6; }
+    .note-box { background-color: #F5F3FF; border: 1px solid #DDD6FE; border-radius: 8px; padding: 15px; margin: 20px 0; border-left: 4px solid #7C3AED; font-style: italic; }
+    .btn { display: inline-block; padding: 12px 24px; background-color: #7C3AED; color: #FFFFFF !important; text-decoration: none; border-radius: 8px; font-weight: bold; margin: 20px 0; }
+    .footer { text-align: center; font-size: 11px; color: #6B7280; border-top: 1px solid #E5E7EB; padding-top: 15px; margin-top: 25px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">FemWell AI</div>
+    </div>
+    <div class="content">
+      <h2>Your Assessment Has Been Reviewed</h2>
+      <p>Hello,</p>
+      <p>Your linked clinical practitioner, <strong>Dr. {{doctorName}}</strong>, has reviewed your recent preventive screening assessment for <strong>{{condition}}</strong>.</p>
+      <p>The doctor attached the following clinical notes to your assessment record:</p>
+      <div class="note-box">
+        "{{doctorNotes}}"
+      </div>
+      <p>Please log in to your dashboard to review the complete assessment and doctor guidance summary.</p>
+      <div style="text-align: center;">
+        <a href="{{url}}" class="btn">View Reviewed Assessment</a>
+      </div>
+    </div>
+    <div class="footer">
+      <p>FemWell AI — Know Your Body. Protect Your Future.</p>
+      <p>Disclaimer: FemWell AI is a preventive health screening and educational tool. It does not provide medical diagnoses. Always consult a licensed healthcare provider for medical advice.</p>
+    </div>
+  </div>
+</body>
+</html>

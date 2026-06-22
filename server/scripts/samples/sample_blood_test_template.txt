@@ -1,0 +1,34 @@
+Patient: Demo User
+Date: 2026-06-15
+Lab: FemWell Demo Lab
+
+COMPLETE BLOOD COUNT (CBC)
+Hemoglobin: 10.2 g/dL [Reference: 12.0–16.0] — LOW
+WBC: 7,200 /µL [Reference: 4,000–11,000] — NORMAL
+Platelets: 285,000 /µL [Reference: 150,000–400,000] — NORMAL
+
+THYROID PANEL
+TSH: 6.8 mIU/L [Reference: 0.4–4.0] — HIGH
+Free T4: 0.7 ng/dL [Reference: 0.8–1.8] — LOW
+Free T3: 2.1 pg/mL [Reference: 2.3–4.2] — LOW
+
+HORMONE PANEL
+LH: 12.4 mIU/mL [Reference: 2.0–15.0] — NORMAL
+FSH: 5.2 mIU/mL [Reference: 3.0–10.0] — NORMAL
+LH/FSH Ratio: 2.38 [Reference: <2.0] — HIGH
+Prolactin: 28.5 ng/mL [Reference: 2.0–29.2] — NORMAL
+Testosterone (Total): 78 ng/dL [Reference: 15–70] — HIGH
+DHEA-S: 310 µg/dL [Reference: 45–270] — HIGH
+Estradiol (E2): 42 pg/mL [Reference: 30–400] — NORMAL
+
+METABOLIC PANEL
+Fasting Glucose: 102 mg/dL [Reference: 70–100] — BORDERLINE HIGH
+HbA1c: 5.8% [Reference: <5.7%] — BORDERLINE HIGH
+Insulin (Fasting): 18.2 µIU/mL [Reference: 2.6–24.9] — NORMAL
+HOMA-IR: 4.6 [Reference: <2.5] — HIGH
+
+LIPID PROFILE
+Total Cholesterol: 198 mg/dL [Reference: <200] — NORMAL
+Triglycerides: 162 mg/dL [Reference: <150] — HIGH
+HDL: 44 mg/dL [Reference: >50] — LOW
+LDL: 121 mg/dL [Reference: <100] — HIGH
